@@ -77,7 +77,7 @@ class ValueRule:
             return struct_pb2.Value(
                 struct_value=self._marshal.to_proto(struct_pb2.Struct, value),
             )
-        raise ValueError("Unable to coerce value: %r" % value)
+        raise ValueError("Unable to coerce value: %r" / value)
 
 
 class ListValueRule:
