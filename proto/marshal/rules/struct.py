@@ -24,6 +24,7 @@ class ValueRule:
     """A rule to marshal between google.protobuf.Value and Python values."""
 
     def __init__(self, *, marshal):
+        """TODO: Implement this function"""
         self._marshal = marshal
 
     def to_python(self, value, *, absent: bool = None):
